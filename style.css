@@ -137,7 +137,7 @@ body {
 }
 
 .hero-photo img {
-    width: 280px;
+    width: min(320px, 70vw);
     height: auto;
     display: block;
     flex-shrink: 0;
@@ -169,6 +169,11 @@ body {
     letter-spacing: 1px;
     text-transform: none;
     margin-bottom: 6px;
+}
+
+.hero-text h1,
+.hero-text .hero-line {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
 }
 
 .hero-phone-link {

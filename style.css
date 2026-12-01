@@ -176,6 +176,20 @@ body {
     text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
 }
 
+@media (min-width: 769px) {
+    .hero {
+        padding-top: 130px;
+    }
+}
+
+.hero-contact-btn {
+    margin-top: 14px;
+    padding: 12px 36px;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+    pointer-events: auto;
+}
+
 .hero-phone-link {
     color: inherit;
     text-decoration: none;
@@ -422,7 +436,13 @@ body {
 @media (max-width: 768px) {
     .hero h1,
     .hero-text .hero-line {
-        font-size: 2rem;
+        font-size: 1.5rem;
+    }
+
+    .hero-contact-btn {
+        margin-top: 8px;
+        padding: 10px 28px;
+        font-size: 0.9rem;
     }
 
     .cta-section h2 {
@@ -431,7 +451,7 @@ body {
 
     .hero-text {
         justify-content: flex-end;
-        padding-bottom: 0px;
+        padding-bottom: 10px;
     }
 
     .intro-badge {

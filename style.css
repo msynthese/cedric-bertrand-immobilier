@@ -432,10 +432,9 @@ body {
 
 .btn-estimer-wrapper {
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
     align-items: center;
     gap: 20px;
-    padding-right: 80px;
 }
 
 .btn-estimer-wrapper .btn-primary {

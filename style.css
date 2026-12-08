@@ -393,11 +393,6 @@ body {
     transform: scale(1.05);
 }
 
-@keyframes pulse-estimer {
-    0%, 100% { box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35); opacity: 1; }
-    50%       { box-shadow: 0 6px 40px rgba(162, 147, 114, 0.85); opacity: 0.82; }
-}
-
 .btn-estimer-wrapper {
     display: flex;
     justify-content: flex-end;
@@ -413,18 +408,15 @@ body {
 .btn-estimer {
     display: inline-block;
     margin-top: 20px;
-    padding: 18px 52px;
+    padding: 15px 40px;
     background-color: var(--button-color);
     color: var(--white);
     font-weight: 700;
-    font-size: 1.15rem;
     text-decoration: none;
     text-transform: uppercase;
     border-radius: 50px;
-    letter-spacing: 0.05em;
     transition: background-color 0.3s ease, transform 0.2s ease;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
-    animation: pulse-estimer 1.8s ease-in-out infinite;
+    box-shadow: 0 4px 15px rgba(162, 147, 114, 0.4);
 }
 
 .btn-estimer:hover {

@@ -298,7 +298,7 @@ main {
     color: #555;
 }
 
-@media (min-width: 769px) {
+@media (min-width: 1700px) {
     .side-info {
         position: absolute;
         top: 40px;
@@ -494,6 +494,22 @@ main {
         padding-bottom: 10px;
     }
 
+    .btn-estimer-wrapper {
+        justify-content: center;
+        flex-wrap: wrap;
+        padding-right: 0;
+        gap: 12px;
+    }
+
+    .intro {
+        padding: 20px 20px;
+    }
+}
+
+/* En dessous de 1700px, pas assez de marge pour flotter le bloc
+   Google/RSAC à gauche sans chevaucher le contenu : on le garde
+   dans le flux normal de la page (mobile, tablette, portable). */
+@media (max-width: 1699px) {
     .intro-badge {
         width: 100%;
         justify-content: center;
@@ -507,16 +523,5 @@ main {
     .legal-info {
         max-width: 100%;
         text-align: center;
-    }
-
-    .btn-estimer-wrapper {
-        justify-content: center;
-        flex-wrap: wrap;
-        padding-right: 0;
-        gap: 12px;
-    }
-
-    .intro {
-        padding: 20px 20px;
     }
 }

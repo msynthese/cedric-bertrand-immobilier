@@ -71,7 +71,11 @@
             <!-- Formulaire de contact -->
             <div style="width: 100%; margin-top: 50px; background: var(--light-bg); padding: 40px; border-radius: 8px;">
                 <h3 style="margin-bottom: 20px; color: var(--primary-color);">Envoyez-moi un message</h3>
-                <form action="#" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+                <form action="contact.php" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+                    <div style="position: absolute; left: -9999px;" aria-hidden="true">
+                        <label for="website">Ne pas remplir</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
                     <div>
                         <label for="name" style="display: block; margin-bottom: 5px; font-weight: 600;">Nom</label>
                         <input type="text" id="name" name="name" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;">

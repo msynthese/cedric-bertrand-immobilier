@@ -1,6 +1,8 @@
 :root {
     --primary-color: #2c3e50; /* Dark blue/slate */
-    --accent-color: #e67e22; /* Burnt orange for buttons/highlights */
+    --accent-color: #e67e22; /* Burnt orange for highlights (divider, icons) */
+    --button-color: #a29372; /* Taupe for all buttons */
+    --button-color-hover: #8a7d61;
     --text-color: #333;
     --light-bg: #f9f9f9;
     --white: #ffffff;
@@ -376,24 +378,24 @@ body {
 .btn-primary {
     display: inline-block;
     padding: 15px 40px;
-    background-color: var(--accent-color);
+    background-color: var(--button-color);
     color: var(--white);
     font-weight: 700;
     text-decoration: none;
     text-transform: uppercase;
     border-radius: 50px;
     transition: background-color 0.3s ease, transform 0.2s ease;
-    box-shadow: 0 4px 15px rgba(230, 126, 34, 0.4);
+    box-shadow: 0 4px 15px rgba(162, 147, 114, 0.4);
 }
 
 .btn-primary:hover {
-    background-color: #d35400;
+    background-color: var(--button-color-hover);
     transform: scale(1.05);
 }
 
 @keyframes pulse-estimer {
     0%, 100% { box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35); opacity: 1; }
-    50%       { box-shadow: 0 6px 40px rgba(230, 126, 34, 0.85); opacity: 0.82; }
+    50%       { box-shadow: 0 6px 40px rgba(162, 147, 114, 0.85); opacity: 0.82; }
 }
 
 .btn-estimer-wrapper {
@@ -412,7 +414,7 @@ body {
     display: inline-block;
     margin-top: 20px;
     padding: 18px 52px;
-    background-color: var(--accent-color);
+    background-color: var(--button-color);
     color: var(--white);
     font-weight: 700;
     font-size: 1.15rem;
@@ -426,7 +428,7 @@ body {
 }
 
 .btn-estimer:hover {
-    background-color: #d35400;
+    background-color: var(--button-color-hover);
     transform: scale(1.05);
 }
 

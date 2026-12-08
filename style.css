@@ -397,8 +397,15 @@ body {
 }
 
 .btn-estimer-wrapper {
-    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
     padding-right: 80px;
+}
+
+.btn-estimer-wrapper .btn-primary {
+    margin-top: 20px;
 }
 
 .btn-estimer {
@@ -460,8 +467,10 @@ body {
     }
 
     .btn-estimer-wrapper {
-        text-align: center;
+        justify-content: center;
+        flex-wrap: wrap;
         padding-right: 0;
+        gap: 12px;
     }
 
     .intro {
